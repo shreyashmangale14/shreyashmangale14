@@ -2,39 +2,40 @@
 
 # Hi, I'm Shreyash Mangale 👋
 
-**Chartered Accountant · UGC NET Commerce aspirant · I build free study tools**
+**Chartered Accountant · Lawyer · AI Automation & Web Developer · Equity Research**
 
-[![App](https://img.shields.io/badge/NET%20Commerce%20Prep-open%20the%20app-4f46e5?style=for-the-badge&logo=netlify&logoColor=white)](https://net-commerce-prep.netlify.app)
-[![Repo](https://img.shields.io/badge/source-ugc--net--commerce--prep-24292f?style=for-the-badge&logo=github)](https://github.com/shreyashmangale14/ugc-net-commerce-prep)
+*I combine finance, law and technology to build smart, automated solutions.*
 
 </div>
 
 ### 🧑‍💼 About me
-- 🎓 **Chartered Accountant (CA)** with a strong interest in commerce, accounting, finance and taxation.
-- 📚 Preparing for **UGC NET Commerce (Code 08)** — and turning that preparation into tools other aspirants can use for free.
-- 💡 I like making difficult topics simple: clear notes, everyday examples and smart revision.
+- 📊 **Chartered Accountant (CA)** — accounting, taxation, audit and financial analysis.
+- ⚖️ **Lawyer** — corporate, commercial and tax law.
+- 🤖 **AI automation** — I build AI-powered workflows that remove repetitive work and save hours.
+- 🌐 **Website & app development** — fast, modern, mobile-friendly websites and web apps.
+- 🐍 **Python** — scripting, data processing, automation and analysis.
+- 📈 **Equity research** — company analysis, financial modelling and valuation.
 
-### 🚀 Featured project — [NET Commerce Prep](https://github.com/shreyashmangale14/ugc-net-commerce-prep)
-A free, installable study app for **UGC NET Paper 1 + Commerce**:
-
+### 💼 What I can help with
 | | |
 |---|---|
-| 📖 Notes for all **20 units** in simple language | 🎧 **Audio teacher** in English & हिंदी |
-| 📝 **3,058 real PYQs** with step-by-step solutions | ⚡ **Master revision lists** — chronologies, match tables, rates, keyword cues |
-| 🧪 Practice that saves & resumes, **mocks**, real papers | 📲 Works **offline**, installs on phone & tablet, syncs across devices |
+| 🤖 AI agents & workflow automation | 🌐 Websites, web apps & installable PWAs |
+| 🐍 Python scripts, data cleaning & reports | 📈 Equity research, valuation & financial models |
+| 📊 Finance, tax & compliance automation | ⚖️ Legal & business process digitisation |
 
-👉 **Try it:** https://net-commerce-prep.netlify.app
-
-### 🛠️ Tools I use
-![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
+### 🛠️ Tools & tech
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
+![Claude AI](https://img.shields.io/badge/Claude%20AI-D97757?logo=anthropic&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?logo=netlify&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 <div align="center">
 
-⭐ *If NET Commerce Prep helps you, star the repo and share it with fellow aspirants!*
+⭐ *Open to collaborations in AI automation, web development and finance-tech.*
 
 </div>
